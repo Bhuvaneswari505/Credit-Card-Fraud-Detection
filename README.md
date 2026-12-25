@@ -47,5 +47,4 @@ jupyter notebook fraud_detection.ipynb
 - Add cross-validation
 - Deploy as a simple API or Streamlit app
 
-## Author
-[Your Name] - [LinkedIn / email]
+
